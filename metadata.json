@@ -1,0 +1,6 @@
+{
+  "name": "ViewByte Technologies",
+  "description": "Official company website for ViewByte Technologies in Zamboanga City — builders of RentalMap (WMSU Rental Finder), connecting WMSU students to verified nearby rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
