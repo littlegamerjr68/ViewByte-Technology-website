@@ -4,11 +4,11 @@ export const COMPANY = {
   phone: '0991 479 1105',
   phoneHref: 'tel:09914791105',
   logoSrc: '/assets/aistudio/logo_view_3d249d7a.png',
-  productImageSrc: '/src/assets/images/product_rentalmap_preview_1796549939120.jpg',
+  productImageSrc: '/assets/aistudio/952324306_1610087647804721_818067173097444822_n_eb23d6c5.jpg',
 };
 
 export const PRODUCT = {
-  name: 'RentalMap — WMSU Rental Finder',
+  name: 'HOMiE — WMSU Rental Finder',
   url: 'https://rentalmap-wmsu-rental-finder.ai.studio',
   youtubeUrl: 'https://youtu.be/VlssvS-Xkn8?si=cHx1NUP8nAdYp2fm',
   youtubeEmbedUrl: 'https://www.youtube.com/embed/VlssvS-Xkn8?rel=0',
@@ -39,9 +39,9 @@ export const ABOUT_CARDS = [
 
 export const APP_USAGE_STEPS = [
   {
-    title: 'Open RentalMap',
+    title: 'Open HOMiE',
     description:
-      'Visit rentalmap-wmsu-rental-finder.ai.studio in any mobile or desktop browser—completely free for WMSU students with no installation required.',
+      'Visit the website in any mobile or desktop browser—completely free for WMSU students with no installation required.',
   },
   {
     title: 'Browse the Campus Map',

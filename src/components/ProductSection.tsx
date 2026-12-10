@@ -39,15 +39,23 @@ export function ProductSection() {
         {/* 1. Overview: EOSE-style rounded-3xl showcase card */}
         <div className="rounded-3xl p-6 sm:p-8 bg-white/90 dark:bg-slate-900/85 border border-zinc-200/90 dark:border-blue-500/20 shadow-lg shadow-slate-900/5 dark:shadow-[0_0_25px_rgba(0,0,0,0.45)] transition-all duration-300 hover:border-blue-400/70 dark:hover:border-blue-400/50">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-center">
-            <div className="rounded-2xl overflow-hidden border border-zinc-200 dark:border-white/10 bg-zinc-100 dark:bg-slate-950 aspect-[16/10]">
+            <a
+              href={PRODUCT.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open ${PRODUCT.name}`}
+              className="group rounded-2xl overflow-hidden border border-zinc-200 dark:border-white/10 bg-black flex items-center justify-center p-4 sm:p-6 aspect-[16/10] transition-transform duration-300 hover:scale-[1.01] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
+            >
               {!overviewImgError ? (
-                <img
-                  src={COMPANY.productImageSrc}
-                  alt="RentalMap — WMSU Rental Finder preview on laptop and mobile"
-                  referrerPolicy="no-referrer"
-                  onError={() => setOverviewImgError(true)}
-                  className="w-full h-full object-cover"
-                />
+                <div className="relative w-full aspect-[990/305] overflow-hidden">
+                  <img
+                    src={COMPANY.productImageSrc}
+                    alt="HOMiE — WMSU Rental Finder main logo"
+                    referrerPolicy="no-referrer"
+                    onError={() => setOverviewImgError(true)}
+                    className="absolute left-[-50.81%] top-[-218.69%] w-[202.02%] max-w-none h-auto"
+                  />
+                </div>
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center">
                   <MapPin className="w-10 h-10 text-blue-600 dark:text-blue-400 mb-2" />
@@ -56,11 +64,11 @@ export function ProductSection() {
                   </p>
                 </div>
               )}
-            </div>
+            </a>
 
             <div className="space-y-4">
               <p className="text-sm font-semibold text-blue-600 dark:text-blue-400">
-                Featured software
+                Featured web
               </p>
               <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-white text-balance">
                 {PRODUCT.name}
@@ -75,7 +83,7 @@ export function ProductSection() {
                   rel="noopener noreferrer"
                   className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-2.5 text-sm font-semibold rounded-full bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-400 text-white dark:text-slate-950 shadow-[0_0_18px_rgba(37,99,235,0.4)] transition-all whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
                 >
-                  Open RentalMap
+                  Open HOMiE
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>
@@ -161,7 +169,7 @@ export function ProductSection() {
           <div className="rounded-2xl overflow-hidden border border-zinc-200 dark:border-white/10 bg-zinc-900 aspect-video">
             <iframe
               src={PRODUCT.youtubeEmbedUrl}
-              title="RentalMap — WMSU Rental Finder tutorial video"
+              title="HOMiE — WMSU Rental Finder tutorial video"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
               loading="lazy"

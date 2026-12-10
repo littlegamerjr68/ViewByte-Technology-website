@@ -12,7 +12,7 @@ export function Footer() {
             referrerPolicy="no-referrer"
             className="w-7 h-7 rounded-full object-contain p-0.5 bg-white border border-blue-200 dark:border-blue-500/40 shrink-0"
           />
-          <p className="text-sm text-zinc-600 dark:text-zinc-400">
+          <p className="text-sm leading-none text-zinc-600 dark:text-zinc-400">
             &copy; {new Date().getFullYear()} {COMPANY.name}
           </p>
         </div>

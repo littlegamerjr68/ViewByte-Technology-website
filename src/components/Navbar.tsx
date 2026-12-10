@@ -34,7 +34,7 @@ export function Navbar({ theme, onToggleTheme, activeSection, isScrolled }: Navb
           {/* Left: Circular Logo + Company Name */}
           <a
             href="#home"
-            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-full"
+            className="flex items-center gap-2.5 sm:gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-full"
           >
             {!logoFailed ? (
               <img
@@ -43,32 +43,32 @@ export function Navbar({ theme, onToggleTheme, activeSection, isScrolled }: Navb
                 referrerPolicy="no-referrer"
                 onError={() => setLogoFailed(true)}
                 className={`rounded-full object-contain p-0.5 bg-white border border-blue-200 dark:border-blue-500/40 shrink-0 transition-all duration-300 ${
-                  isScrolled ? 'w-8 h-8 sm:w-10 sm:h-10' : 'w-9 h-9 sm:w-12 sm:h-12'
+                  isScrolled ? 'w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10' : 'w-9 h-9 sm:w-10 sm:h-10 lg:w-11 lg:h-11'
                 }`}
               />
             ) : (
               <span
                 aria-hidden="true"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-blue-600 text-white font-display font-bold text-sm flex items-center justify-center shrink-0"
+                className="w-9 h-9 sm:w-10 sm:h-10 lg:w-11 lg:h-11 rounded-full bg-blue-600 text-white font-display font-bold text-sm flex items-center justify-center shrink-0"
               >
                 VB
               </span>
             )}
-            <span className="hidden sm:inline font-display text-base lg:text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
+            <span className="hidden sm:inline font-display text-sm md:text-base lg:text-lg font-bold tracking-tight leading-none text-zinc-900 dark:text-white">
               {COMPANY.name}
             </span>
           </a>
 
           {/* Right: Navigation Links + Theme Toggle Button */}
-          <div className="flex items-center gap-1.5 sm:gap-3">
-            <nav aria-label="Primary navigation" className="flex items-center gap-0.5 sm:gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 md:gap-3">
+            <nav aria-label="Primary navigation" className="flex items-center gap-0.5 sm:gap-1 md:gap-2">
               {NAV_LINKS.map((link) => {
                 const isActive = activeSection === link.id;
                 return (
                   <a
                     key={link.id}
                     href={`#${link.id}`}
-                    className={`px-2.5 sm:px-4 lg:px-5 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm lg:text-base font-semibold whitespace-nowrap shrink-0 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${
+                    className={`px-2.5 sm:px-3 md:px-4 lg:px-5 py-1.5 sm:py-2 rounded-full text-xs md:text-sm lg:text-base font-semibold whitespace-nowrap shrink-0 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 ${
                       isActive
                         ? 'bg-blue-600 text-white shadow-[0_0_14px_rgba(37,99,235,0.55)] dark:bg-blue-500 dark:text-slate-950'
                         : 'text-zinc-700 dark:text-zinc-200 hover:bg-blue-50 dark:hover:bg-blue-950/60 hover:text-blue-600 dark:hover:text-blue-300'
